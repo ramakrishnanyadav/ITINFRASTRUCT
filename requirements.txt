@@ -1,4 +1,5 @@
-streamlit==1.28.0
-pandas==2.0.3
-plotly==5.17.0
-numpy==1.24.3
+# Updated for Python 3.13 compatibility
+streamlit==1.36.0
+pandas==2.2.3
+plotly==5.24.0
+numpy==2.1.3
